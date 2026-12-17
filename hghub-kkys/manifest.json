@@ -1,6 +1,6 @@
 {
   "id": "hghub-kkys",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "name": "可可影视",
   "label": "可可影视",
   "aliases": [
@@ -1381,6 +1381,94 @@
         {
           "value": "都市",
           "label": "都市"
+        },
+        {
+          "value": "热血",
+          "label": "热血"
+        },
+        {
+          "value": "搞笑",
+          "label": "搞笑"
+        },
+        {
+          "value": "魔法",
+          "label": "魔法"
+        },
+        {
+          "value": "少女",
+          "label": "少女"
+        },
+        {
+          "value": "治愈",
+          "label": "治愈"
+        },
+        {
+          "value": "运动",
+          "label": "运动"
+        },
+        {
+          "value": "推理",
+          "label": "推理"
+        },
+        {
+          "value": "亲子",
+          "label": "亲子"
+        },
+        {
+          "value": "综艺",
+          "label": "综艺"
+        },
+        {
+          "value": "纪录",
+          "label": "纪录"
+        },
+        {
+          "value": "真人秀",
+          "label": "真人秀"
+        },
+        {
+          "value": "脱口秀",
+          "label": "脱口秀"
+        },
+        {
+          "value": "相声",
+          "label": "相声"
+        },
+        {
+          "value": "节目",
+          "label": "节目"
+        },
+        {
+          "value": "Season",
+          "label": "Season"
+        },
+        {
+          "value": "纪录片",
+          "label": "纪录片"
+        },
+        {
+          "value": "晚会",
+          "label": "晚会"
+        },
+        {
+          "value": "逆袭",
+          "label": "逆袭"
+        },
+        {
+          "value": "复仇",
+          "label": "复仇"
+        },
+        {
+          "value": "甜宠",
+          "label": "甜宠"
+        },
+        {
+          "value": "虐心",
+          "label": "虐心"
+        },
+        {
+          "value": "穿越",
+          "label": "穿越"
         }
       ]
     },
@@ -1393,15 +1481,15 @@
           "label": "全部"
         },
         {
-          "value": "大陆",
+          "value": "中国大陆",
           "label": "大陆"
         },
         {
-          "value": "香港",
+          "value": "中国香港",
           "label": "香港"
         },
         {
-          "value": "台湾",
+          "value": "中国台湾",
           "label": "台湾"
         },
         {
