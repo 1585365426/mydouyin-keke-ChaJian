@@ -1,6 +1,6 @@
 {
   "id": "hghub-kkys",
-  "version": "1.7.0",
+  "version": "1.9.0",
   "name": "可可影视",
   "label": "可可影视",
   "aliases": [
@@ -1291,6 +1291,106 @@
           "label": "全部"
         },
         {
+          "value": "真人秀",
+          "label": "真人秀（综艺）"
+        },
+        {
+          "value": "脱口秀",
+          "label": "脱口秀（综艺）"
+        },
+        {
+          "value": "纪录",
+          "label": "纪录（综艺）"
+        },
+        {
+          "value": "综艺",
+          "label": "综艺（综艺）"
+        },
+        {
+          "value": "相声",
+          "label": "相声（综艺）"
+        },
+        {
+          "value": "节目",
+          "label": "节目（综艺）"
+        },
+        {
+          "value": "搞笑",
+          "label": "搞笑（综艺）"
+        },
+        {
+          "value": "晚会",
+          "label": "晚会（综艺）"
+        },
+        {
+          "value": "歌舞",
+          "label": "歌舞（综艺）"
+        },
+        {
+          "value": "传记",
+          "label": "传记（综艺）"
+        },
+        {
+          "value": "记录",
+          "label": "记录（综艺）"
+        },
+        {
+          "value": "Season",
+          "label": "Season（综艺）"
+        },
+        {
+          "value": "动画",
+          "label": "动画（动漫）"
+        },
+        {
+          "value": "热血",
+          "label": "热血（动漫）"
+        },
+        {
+          "value": "魔法",
+          "label": "魔法（动漫）"
+        },
+        {
+          "value": "少女",
+          "label": "少女（动漫）"
+        },
+        {
+          "value": "治愈",
+          "label": "治愈（动漫）"
+        },
+        {
+          "value": "亲子",
+          "label": "亲子（动漫）"
+        },
+        {
+          "value": "运动",
+          "label": "运动（动漫）"
+        },
+        {
+          "value": "逆袭",
+          "label": "逆袭（短剧）"
+        },
+        {
+          "value": "复仇",
+          "label": "复仇（短剧）"
+        },
+        {
+          "value": "甜宠",
+          "label": "甜宠（短剧）"
+        },
+        {
+          "value": "虐心",
+          "label": "虐心（短剧）"
+        },
+        {
+          "value": "穿越",
+          "label": "穿越（短剧）"
+        },
+        {
+          "value": "重生",
+          "label": "重生（短剧）"
+        },
+        {
           "value": "爱情",
           "label": "爱情"
         },
@@ -1303,12 +1403,8 @@
           "label": "动作"
         },
         {
-          "value": "恐怖",
-          "label": "恐怖"
-        },
-        {
-          "value": "惊悚",
-          "label": "惊悚"
+          "value": "悬疑",
+          "label": "悬疑"
         },
         {
           "value": "犯罪",
@@ -1319,20 +1415,12 @@
           "label": "科幻"
         },
         {
-          "value": "悬疑",
-          "label": "悬疑"
-        },
-        {
           "value": "奇幻",
           "label": "奇幻"
         },
         {
           "value": "冒险",
           "label": "冒险"
-        },
-        {
-          "value": "战争",
-          "label": "战争"
         },
         {
           "value": "历史",
@@ -1347,34 +1435,6 @@
           "label": "家庭"
         },
         {
-          "value": "传记",
-          "label": "传记"
-        },
-        {
-          "value": "武侠",
-          "label": "武侠"
-        },
-        {
-          "value": "歌舞",
-          "label": "歌舞"
-        },
-        {
-          "value": "短片",
-          "label": "短片"
-        },
-        {
-          "value": "动画",
-          "label": "动画"
-        },
-        {
-          "value": "儿童",
-          "label": "儿童"
-        },
-        {
-          "value": "职场",
-          "label": "职场"
-        },
-        {
           "value": "剧情",
           "label": "剧情"
         },
@@ -1383,92 +1443,12 @@
           "label": "都市"
         },
         {
-          "value": "热血",
-          "label": "热血"
+          "value": "恐怖",
+          "label": "恐怖"
         },
         {
-          "value": "搞笑",
-          "label": "搞笑"
-        },
-        {
-          "value": "魔法",
-          "label": "魔法"
-        },
-        {
-          "value": "少女",
-          "label": "少女"
-        },
-        {
-          "value": "治愈",
-          "label": "治愈"
-        },
-        {
-          "value": "运动",
-          "label": "运动"
-        },
-        {
-          "value": "推理",
-          "label": "推理"
-        },
-        {
-          "value": "亲子",
-          "label": "亲子"
-        },
-        {
-          "value": "综艺",
-          "label": "综艺"
-        },
-        {
-          "value": "纪录",
-          "label": "纪录"
-        },
-        {
-          "value": "真人秀",
-          "label": "真人秀"
-        },
-        {
-          "value": "脱口秀",
-          "label": "脱口秀"
-        },
-        {
-          "value": "相声",
-          "label": "相声"
-        },
-        {
-          "value": "节目",
-          "label": "节目"
-        },
-        {
-          "value": "Season",
-          "label": "Season"
-        },
-        {
-          "value": "纪录片",
-          "label": "纪录片"
-        },
-        {
-          "value": "晚会",
-          "label": "晚会"
-        },
-        {
-          "value": "逆袭",
-          "label": "逆袭"
-        },
-        {
-          "value": "复仇",
-          "label": "复仇"
-        },
-        {
-          "value": "甜宠",
-          "label": "甜宠"
-        },
-        {
-          "value": "虐心",
-          "label": "虐心"
-        },
-        {
-          "value": "穿越",
-          "label": "穿越"
+          "value": "武侠",
+          "label": "武侠"
         }
       ]
     },
